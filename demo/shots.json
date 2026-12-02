@@ -1,0 +1,38 @@
+{
+  "shots": [
+    {
+      "name": "editor",
+      "caption": "Build a page from rows (links, headers, embeds, email capture, socials) beside a live preview of the page itself.",
+      "path": "/pages/page-studio",
+      "steps": []
+    },
+    {
+      "name": "design",
+      "caption": "Switch a page's template and the live preview restyles at once.",
+      "path": "/pages/page-studio",
+      "steps": [
+        { "click": { "text": "Design", "selector": "button" } },
+        { "click": { "text": "Sunset", "selector": "button" }, "seconds": 4 }
+      ]
+    },
+    {
+      "name": "templates",
+      "caption": "Every look a page can wear. Download one as markdown, edit it, and paste it back as a new template.",
+      "path": "/templates",
+      "steps": []
+    },
+    {
+      "name": "page-video",
+      "caption": "Open a client's page, give it the Sunset template, then recolour its printable contact card.",
+      "alt": "A recording of the link pages app: the cursor opens Northlight Studio's page, switches to the Design tab, picks the Sunset template so the preview turns into a pink gradient, opens the Card tab, and picks red, turning the black contact card with its QR code red.",
+      "video": true,
+      "steps": [
+        { "click": { "text": "Northlight Studio", "selector": "button" }, "seconds": 4 },
+        { "click": { "text": "Design", "selector": "button" }, "seconds": 1.5 },
+        { "click": { "text": "Sunset", "selector": "button" }, "seconds": 2.5 },
+        { "click": { "text": "Card", "selector": "button" }, "seconds": 2 },
+        { "click": { "selector": "[aria-label=\"Card colour #c0472f\"]" }, "seconds": 4 }
+      ]
+    }
+  ]
+}
